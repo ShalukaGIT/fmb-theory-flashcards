@@ -119,7 +119,7 @@ window.CARD_DATA = [{"t": "Food Business", "e": "Any enterprise involved in the 
       '<div class="track"><div class="fill" style="width:' + (mc / total * 100) + '%"></div></div>' +
       '<div class="meta"><span class="count">Card ' + (pos + 1) + ' / ' + total + '</span>' +
       '<span class="marked">' + mc + ' / ' + total + ' marked</span></div>' +
-      '<div class="stage"><div class="card' + (flipped ? ' flipped' : '') + '" id="card">' +
+      '<div class="stage"><div class="card' + (flipped ? ' flipped' : '') + '" id="card"><div class="card-inner">' +
         '<div class="face front"><div class="theory">' + card.data.t + '</div>' +
           '<div class="hint">tap to flip</div>' +
           (card.mark === 'got' ? '<div class="badge">\u2713 got it</div>' : card.mark === 'again' ? '<div class="badge" style="color:#b02a2a">\u21bb review again</div>' : '') +
@@ -129,7 +129,7 @@ window.CARD_DATA = [{"t": "Food Business", "e": "Any enterprise involved in the 
           '<div class="sec"><div class="sec-label">Key Points</div><div class="sec-box">' + card.data.k + '</div></div>' +
           '<div class="sec"><div class="sec-label">Real-Life Examples</div><div class="sec-box">' + card.data.x + '</div></div>' +
         '</div>' +
-      '</div></div>' +
+      '</div></div></div>' +
       '<div class="controls">' +
         '<button class="navbtn" id="prev">\u2190 Prev</button>' +
         '<button class="navbtn" id="shuf">\u21bb Shuffle</button>' +
